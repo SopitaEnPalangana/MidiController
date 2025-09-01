@@ -1,0 +1,1 @@
+g++ -Iinclude -Ilibs/fltk -Ilibs/fltk/build -Ilibs/rtmidi src/*.cpp libs/rtmidi/RtMidi.cpp -Llibs/fltk/build/lib -lfltk -lwinmm -lole32 -luuid -lcomctl32 -lgdi32 -lcomdlg32 -lws2_32 -lgdiplus -lwinspool -mwindows -o bin/mccc.exe
